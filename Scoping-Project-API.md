@@ -195,7 +195,7 @@ User-Authentication-API can be used to login, signup user and get user specific 
    * 401 - Invalid token
 
 
-### Database Schema
+## Database Schema
 
 MongoDB Database 
 
