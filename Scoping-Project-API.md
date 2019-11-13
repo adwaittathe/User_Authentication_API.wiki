@@ -73,7 +73,7 @@ User-Authentication-API can be used to login, signup user and get user specific 
 ```
 “token” :[TOKEN]
 ```
-* Request Payload(ody) -
+* Request Payload(Body) -
 ```
 {
   "teamId" : "2"
@@ -90,6 +90,35 @@ User-Authentication-API can be used to login, signup user and get user specific 
         "5dc7481ce1cf0d25bec3a0a0": "20",
         "5dcb8ee155378644c2be8ddf": "90"
     }
+}
+```
+
+* Status codes - 
+   * 200 - success
+   * 400 - Access denied. Token not provided
+   * 401 - Invalid token
+
+
+### Send Score for Team 
+> http://ec2-54-86-229-201.compute-1.amazonaws.com/api/scoping/sendScoreForTeam
+* Method - POST
+* Request Payload(Header) -
+```
+“token” :[TOKEN]
+```
+* Request Payload(Body) -
+```
+{
+    "teamId":"4",
+    "score": "200"
+}
+```
+
+* Response Payload- 
+```
+{
+    "status": 200,
+    "message": "Team Score updated successfully"
 }
 ```
 
