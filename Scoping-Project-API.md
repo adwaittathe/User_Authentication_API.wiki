@@ -14,7 +14,7 @@ API can be used to easily authenticate users for mobile applications.The server 
 User-Authentication-API can be used to login, signup user and get user specific information.
 > In the examples on this page, you would replace [TOKEN] with the token returned by this API after user SignUp/Login.
 ### Login 
-> http://ec2-18-234-241-134.compute-1.amazonaws.com/api/user/login
+> http://ec2-54-86-229-201.compute-1.amazonaws.com/api/user/login
 * Method - Post 
 * Request Payload - 
    ```
@@ -24,7 +24,8 @@ User-Authentication-API can be used to login, signup user and get user specific 
    }
    ```
 * Response Payload- 
-   ```{
+   ``` 
+   {
        "status": 200,
        "id": "5d8b97164dfcab1a47b215ed",
        "token":"[TOKEN]",
@@ -40,7 +41,7 @@ User-Authentication-API can be used to login, signup user and get user specific 
 
 
 ### Get Judge Profile 
-> http://ec2-18-234-241-134.compute-1.amazonaws.com/api/user/details
+> http://ec2-54-86-229-201.compute-1.amazonaws.com/api/scoping/getJudgeProfile
 * Method - POST
 * Request Payload(Header) -
 ```
