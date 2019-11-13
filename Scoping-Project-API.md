@@ -194,6 +194,75 @@ User-Authentication-API can be used to login, signup user and get user specific 
    * 401 - Invalid token
 
 
+### Database Schema
+
+MongoDB Database 
+
+* User Schema
+```
+const userSchema = new mongoose.Schema({
+    firstName : {
+        type : String,
+        required : true
+    },
+    lastName : {
+        type : String,
+        required : true
+    },
+    gender: {
+        type :String,
+        required : true
+    },
+    contactNo: {
+        type:String,
+        min : 10,
+        max : 10,
+        required: true
+    },
+    age : {
+        type:String,
+        min : 1,
+        max : 3,
+        required:true
+    },
+    email : {
+        type : String,
+        required : true,
+        max : 255
+    },
+    customerId :{
+        type : String
+    },
+    password : {
+        type : String,
+        min : 6,
+        required : true
+    },
+    createdAt : {
+        type : Date,
+         default : Date.now
+    }
+});
+```
+
+* Team Schema
+```
+const teamSchema = new mongoose.Schema({
+    teamId : {
+        type : String
+    },
+    name : {
+        type : String
+    },
+    score : {
+        type : Object
+    },
+    finalScore : {
+        type : String
+    }
+});
+```
+
 ## References
 - [JWT](https://jwt.io) - Decode, Verify, and generate JWT
 - [Node.js](https://nodejs.org/en/) - JavaScript runtime
