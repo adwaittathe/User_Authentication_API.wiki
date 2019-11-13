@@ -8,8 +8,6 @@ API can be used to easily authenticate users for mobile applications.The server 
     * [Send Score For Team](#send-score-for-team)
     * [Get Team Scores](#get-team-scores)
 * [Database Schema](#database-schema)
-    * [User Schema](#user-schema)
-    * [Team Schema](#team-schema)
 * [References](#references)
 
 ## Get Started
