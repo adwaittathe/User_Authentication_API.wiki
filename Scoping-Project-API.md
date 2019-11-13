@@ -73,6 +73,13 @@ User-Authentication-API can be used to login, signup user and get user specific 
 ```
 “token” :[TOKEN]
 ```
+* Request Payload(ody) -
+```
+{
+  "teamId" : "2"
+}
+```
+
 * Response Payload- 
 ```
 {
