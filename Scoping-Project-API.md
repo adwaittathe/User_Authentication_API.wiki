@@ -6,7 +6,7 @@ API can be used to easily authenticate users for mobile applications.The server 
 * [Get Started](#get-started)
     * [Login](#login)
     * [Get Judge Profile](#get-judge-profile)
-    * [Update User](#update-user)
+    * [Get Team By Id](#update-user)
     * [Delete User](#delete-user)
 * [References](#references)
 
@@ -67,3 +67,28 @@ User-Authentication-API can be used to login, signup user and get user specific 
    * 400 - Access denied. Token not provided
    * 401 - Invalid token
 
+
+### Get Team By ID 
+> http://ec2-54-86-229-201.compute-1.amazonaws.com/api/scoping/getTeambyId
+* Method - POST
+* Request Payload(Header) -
+```
+“token” :[TOKEN]
+```
+* Response Payload- 
+```
+{
+    "status": 200,
+    "teamId": "5dcbb9b9d9bcca51e2c5add7",
+    "name": "3idiots",
+    "score": {
+        "5dc7481ce1cf0d25bec3a0a0": "20",
+        "5dcb8ee155378644c2be8ddf": "90"
+    }
+}
+```
+
+* Status codes - 
+   * 200 - success
+   * 400 - Access denied. Token not provided
+   * 401 - Invalid token
