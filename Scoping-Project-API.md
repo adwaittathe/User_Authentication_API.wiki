@@ -5,7 +5,8 @@ API can be used to easily authenticate users for mobile applications.The server 
     * [Login](#login)
     * [Get Judge Profile](#get-judge-profile)
     * [Get Team By Id](#update-user)
-    * [Delete User](#delete-user)
+    * [Send Score For Team](#send-score-for-team)
+    * [Get Team Scores](#get-team-scores)
 * [References](#references)
 
 ## Get Started
@@ -128,7 +129,7 @@ User-Authentication-API can be used to login, signup user and get user specific 
    * 401 - Invalid token
 
 
-### Get Team For Team 
+### Get Team Scores 
 > http://ec2-54-86-229-201.compute-1.amazonaws.com/api/scoping/getTeamScore
 * Method - GET
 * Request Payload(Header) -
