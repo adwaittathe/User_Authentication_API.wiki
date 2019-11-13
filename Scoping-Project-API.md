@@ -126,3 +126,68 @@ User-Authentication-API can be used to login, signup user and get user specific 
    * 200 - success
    * 400 - Access denied. Token not provided
    * 401 - Invalid token
+
+
+### Get Team For Team 
+> http://ec2-54-86-229-201.compute-1.amazonaws.com/api/scoping/getTeamScore
+* Method - GET
+* Request Payload(Header) -
+```
+“token” :[TOKEN]
+```
+
+* Response Payload- 
+```
+{
+    "status": 200,
+    "team": [
+        {
+            "_id": "5dcbb9b9d9bcca51e2c5add9",
+            "teamId": "4",
+            "name": "Dragons",
+            "finalScore": "119",
+            "__v": 0,
+            "score": {
+                "5dc7481ce1cf0d25bec3a0a0": "38",
+                "5dcb8ee155378644c2be8ddf": "200"
+            }
+        },
+        {
+            "_id": "5dcbb9b9d9bcca51e2c5add7",
+            "teamId": "2",
+            "name": "3idiots",
+            "finalScore": "55",
+            "__v": 0,
+            "score": {
+                "5dc7481ce1cf0d25bec3a0a0": "20",
+                "5dcb8ee155378644c2be8ddf": "90"
+            }
+        },
+        {
+            "_id": "5dcbb9b9d9bcca51e2c5add8",
+            "teamId": "3",
+            "name": "JustDoIt",
+            "finalScore": "50",
+            "__v": 0,
+            "score": {
+                "5dc7481ce1cf0d25bec3a0a0": "50"
+            }
+        },
+        {
+            "_id": "5dcbb9b9d9bcca51e2c5add6",
+            "teamId": "1",
+            "name": "TechGeeks",
+            "finalScore": "25",
+            "__v": 0,
+            "score": {
+                "5dc7481ce1cf0d25bec3a0a0": "25"
+            }
+        }
+    ]
+}
+```
+
+* Status codes - 
+   * 200 - success
+   * 400 - Access denied. Token not provided
+   * 401 - Invalid token
