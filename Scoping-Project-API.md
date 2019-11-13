@@ -1,5 +1,3 @@
-# Scoping Project API
-
 API can be used to easily authenticate users for mobile applications.The server is hosted on AWS EC2.
 
 ## Table of content
