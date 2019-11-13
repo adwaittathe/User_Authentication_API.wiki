@@ -1,13 +1,11 @@
-# User-Authentication-API
+# Scoping Project API
 
-User authentication API can be used to easily authenticate users for mobile applications.\
-API's are hosted on EC2.
+API can be used to easily authenticate users for mobile applications.The server is hosted on AWS EC2.
 
 ## Table of content
 * [Get Started](#get-started)
     * [Login](#login)
-    * [SignUp](#signup)
-    * [Get User Details](#get-user-details)
+    * [Get Judge Profile](#get-judge-profile)
     * [Update User](#update-user)
     * [Delete User](#delete-user)
 * [References](#references)
@@ -38,3 +36,33 @@ User-Authentication-API can be used to login, signup user and get user specific 
 * Status codes -
    * 200 - success
    * 400 - Invalid email/password
+
+
+
+### Get Judge Profile 
+> http://ec2-18-234-241-134.compute-1.amazonaws.com/api/user/details
+* Method - POST
+* Request Payload(Header) -
+```
+“token” :[TOKEN]
+```
+* Response Payload- 
+```
+{
+    "status": 200,
+    "userId": "5dcb237b66978d3752729a04",
+    "firstName": "Chandler",
+    "lastName": "Bing",
+    "email": "chandler1@gmail.com",
+    "gender": "Male",
+    "contactNo": "7047059630",
+    "age": "25",
+    "createdAt": "2019-11-12T21:26:19.118Z"
+}
+```
+
+* Status codes - 
+   * 200 - success
+   * 400 - Access denied. Token not provided
+   * 401 - Invalid token
+
