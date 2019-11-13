@@ -7,6 +7,7 @@ API can be used to easily authenticate users for mobile applications.The server 
     * [Get Team By Id](#update-user)
     * [Send Score For Team](#send-score-for-team)
     * [Get Team Scores](#get-team-scores)
+    * [Database Schema](#database-schema)
 * [References](#references)
 
 ## Get Started
